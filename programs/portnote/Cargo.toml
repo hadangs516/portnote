@@ -1,0 +1,22 @@
+[package]
+name = "portnote"
+version = "0.1.0"
+description = "PortNote - Busan export receivable notes (Busan Blockchain Hackathon 2026)"
+edition = "2021"
+rust-version = "1.75"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "portnote"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = { version = "=0.30.1", features = ["init-if-needed"] }
+anchor-spl = { version = "=0.30.1", default-features = false, features = ["token", "token_2022", "associated_token"] }

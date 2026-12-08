@@ -1,0 +1,332 @@
+{
+  "assumptions": {
+    "fee_bps_of_face": 35,
+    "senior_share": 0.95,
+    "sub_share": 0.05,
+    "unguaranteed_cap": 0.1,
+    "unguaranteed_recovery": 0.6,
+    "stage1_rate": {
+      "lc": 0.052,
+      "guaranteed": 0.055
+    },
+    "stage2_rate": {
+      "guaranteed": 0.06,
+      "lc": 0.056,
+      "unguaranteed": 0.085
+    }
+  },
+  "stage1": {
+    "stage": 1,
+    "count": 8,
+    "face_krw": 1000000000,
+    "investor_principal_krw": 939183888,
+    "senior_claim_krw": 950000000,
+    "investor_profit_krw": 10816112,
+    "fees_krw": 3500000,
+    "investor_yield_annual_pct": 5.41,
+    "weighted_avg_days": 77.7,
+    "guaranteed_share_pct": 100.0,
+    "issuer_cost_annual_pct": 7.16,
+    "sub_retained_krw": 50000000,
+    "sub_net_after_fees_krw": 46500000
+  },
+  "stage2": {
+    "stage": 2,
+    "count": 12,
+    "face_krw": 1000000000,
+    "investor_principal_krw": 939316396,
+    "senior_claim_krw": 950000000,
+    "investor_profit_krw": 10683604,
+    "fees_krw": 3500000,
+    "investor_yield_annual_pct": 6.07,
+    "weighted_avg_days": 68.4,
+    "guaranteed_share_pct": 86.1,
+    "issuer_cost_annual_pct": 8.05,
+    "sub_retained_krw": 50000000,
+    "sub_net_after_fees_krw": 46500000
+  },
+  "stress_s2_single": {
+    "collected_krw": 980800000,
+    "fees_krw": 3500000,
+    "to_senior_krw": 950000000,
+    "senior_claim_krw": 950000000,
+    "to_subordinated_krw": 27300000,
+    "investor_profit_krw": 10683604,
+    "investor_principal_loss_krw": 0,
+    "investor_principal_loss_pct": 0.0,
+    "shortfall_vs_claim_krw": 0,
+    "yield_annual_pct": 6.07
+  },
+  "stress_s2_three": {
+    "collected_krw": 944400000,
+    "fees_krw": 3500000,
+    "to_senior_krw": 940900000,
+    "senior_claim_krw": 950000000,
+    "to_subordinated_krw": 0,
+    "investor_profit_krw": 1583604,
+    "investor_principal_loss_krw": 0,
+    "investor_principal_loss_pct": 0.0,
+    "shortfall_vs_claim_krw": 9100000,
+    "yield_annual_pct": 0.9
+  },
+  "stage1_base": {
+    "collected_krw": 1000000000,
+    "fees_krw": 3500000,
+    "to_senior_krw": 950000000,
+    "senior_claim_krw": 950000000,
+    "to_subordinated_krw": 46500000,
+    "investor_profit_krw": 10816112,
+    "investor_principal_loss_krw": 0,
+    "investor_principal_loss_pct": 0.0,
+    "shortfall_vs_claim_krw": 0,
+    "yield_annual_pct": 5.41
+  },
+  "monthly_stage2": [
+    {
+      "month": "2027-04",
+      "face_krw": 74000000,
+      "investor_receipt_krw": 70300000.0,
+      "count": 1
+    },
+    {
+      "month": "2027-05",
+      "face_krw": 281000000,
+      "investor_receipt_krw": 266950000.0,
+      "count": 4
+    },
+    {
+      "month": "2027-06",
+      "face_krw": 445000000,
+      "investor_receipt_krw": 422750000.0,
+      "count": 5
+    },
+    {
+      "month": "2027-07",
+      "face_krw": 200000000,
+      "investor_receipt_krw": 190000000.0,
+      "count": 2
+    }
+  ],
+  "receivables": [
+    {
+      "rid": "PN1-01",
+      "exporter": "부산 강서구 전력기기 B사",
+      "destination": "미국",
+      "terms": "Usance L/C 90일",
+      "credit_support": "K-SURE",
+      "face_krw": 210000000,
+      "days": 90,
+      "rate": 0.055,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-02",
+      "exporter": "부산 사하구 조선기자재 D사",
+      "destination": "싱가포르",
+      "terms": "Usance L/C 90일",
+      "credit_support": "LC",
+      "face_krw": 165000000,
+      "days": 90,
+      "rate": 0.052,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-03",
+      "exporter": "부산 영도구 수산물 I사",
+      "destination": "미국",
+      "terms": "Usance L/C 60일",
+      "credit_support": "K-SURE",
+      "face_krw": 98000000,
+      "days": 60,
+      "rate": 0.055,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-04",
+      "exporter": "PN1-04 부산 남구 화학소재 G사",
+      "destination": "중국",
+      "terms": "Usance L/C 75일",
+      "credit_support": "K-SURE",
+      "face_krw": 142000000,
+      "days": 75,
+      "rate": 0.055,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-05",
+      "exporter": "부산 기장군 수산가공 C사",
+      "destination": "일본",
+      "terms": "Usance L/C 60일",
+      "credit_support": "LC",
+      "face_krw": 88000000,
+      "days": 60,
+      "rate": 0.052,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-06",
+      "exporter": "부산 동래구 전자부품 J사",
+      "destination": "멕시코",
+      "terms": "Usance L/C 90일",
+      "credit_support": "K-SURE",
+      "face_krw": 176000000,
+      "days": 90,
+      "rate": 0.055,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-07",
+      "exporter": "부산 상사 포장재 H사",
+      "destination": "일본",
+      "terms": "Usance L/C 45일",
+      "credit_support": "LC",
+      "face_krw": 63000000,
+      "days": 45,
+      "rate": 0.052,
+      "stage": 1
+    },
+    {
+      "rid": "PN1-08",
+      "exporter": "부산 사상구 섬유 L사",
+      "destination": "베트남",
+      "terms": "Usance L/C 60일",
+      "credit_support": "K-SURE",
+      "face_krw": 58000000,
+      "days": 60,
+      "rate": 0.055,
+      "stage": 1
+    },
+    {
+      "rid": "PN2-01",
+      "exporter": "부산 사상구 자동차부품 A사",
+      "destination": "미국",
+      "terms": "외상 60일",
+      "credit_support": "K-SURE",
+      "face_krw": 118000000,
+      "days": 60,
+      "rate": 0.06,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-02",
+      "exporter": "부산 강서구 전력기기 B사",
+      "destination": "미국",
+      "terms": "Usance L/C 90일",
+      "credit_support": "LC",
+      "face_krw": 152000000,
+      "days": 90,
+      "rate": 0.056,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-03",
+      "exporter": "부산 기장군 수산가공 C사",
+      "destination": "일본",
+      "terms": "외상 45일",
+      "credit_support": "K-SURE",
+      "face_krw": 74000000,
+      "days": 45,
+      "rate": 0.06,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-04",
+      "exporter": "부산 사하구 조선기자재 D사",
+      "destination": "싱가포르",
+      "terms": "Usance L/C 90일",
+      "credit_support": "LC",
+      "face_krw": 96000000,
+      "days": 90,
+      "rate": 0.056,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-05",
+      "exporter": "부산 해운대구 화장품 E사",
+      "destination": "중국",
+      "terms": "외상 60일",
+      "credit_support": "K-SURE",
+      "face_krw": 63000000,
+      "days": 60,
+      "rate": 0.06,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-06",
+      "exporter": "부산 금정구 기계부품 F사",
+      "destination": "베트남",
+      "terms": "D/P 45일",
+      "credit_support": "NONE",
+      "face_krw": 48000000,
+      "days": 45,
+      "rate": 0.085,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-07",
+      "exporter": "부산 남구 화학소재 G사",
+      "destination": "중국",
+      "terms": "외상 75일",
+      "credit_support": "K-SURE",
+      "face_krw": 87000000,
+      "days": 75,
+      "rate": 0.06,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-08",
+      "exporter": "부산 북구 포장재 H사",
+      "destination": "일본",
+      "terms": "외상 60일",
+      "credit_support": "NONE",
+      "face_krw": 39000000,
+      "days": 60,
+      "rate": 0.085,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-09",
+      "exporter": "부산 영도구 수산물 I사",
+      "destination": "미국",
+      "terms": "Usance L/C 60일",
+      "credit_support": "LC",
+      "face_krw": 71000000,
+      "days": 60,
+      "rate": 0.056,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-10",
+      "exporter": "부산 동래구 전자부품 J사",
+      "destination": "멕시코",
+      "terms": "외상 90일",
+      "credit_support": "K-SURE",
+      "face_krw": 104000000,
+      "days": 90,
+      "rate": 0.06,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-11",
+      "exporter": "부산 강서구 철강가공 K사",
+      "destination": "인도네시아",
+      "terms": "D/P 30일",
+      "credit_support": "NONE",
+      "face_krw": 52000000,
+      "days": 30,
+      "rate": 0.085,
+      "stage": 2
+    },
+    {
+      "rid": "PN2-12",
+      "exporter": "부산 사상구 섬유 L사",
+      "destination": "베트남",
+      "terms": "외상 60일",
+      "credit_support": "K-SURE",
+      "face_krw": 96000000,
+      "days": 60,
+      "rate": 0.06,
+      "stage": 2
+    }
+  ]
+}
